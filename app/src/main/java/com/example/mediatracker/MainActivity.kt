@@ -55,7 +55,7 @@ class MainActivity : AppCompatActivity() {
 
     fun updateReadingProgressViews(){
         findViewById<TextView>(R.id.readingProgressPage).apply {
-            text = "${detail.currentPage}/ ${detail.totalPages}"
+            text = "${detail.currentPage}/${detail.totalPages}"
         }
 
         findViewById<TextView>(R.id.readingProgressPorcent).apply {
